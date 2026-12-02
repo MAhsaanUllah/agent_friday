@@ -10,6 +10,7 @@
     <img src="https://img.shields.io/badge/React_19-Glassmorphism-61DAFB?style=for-the-badge&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/Ollama-Local_LLM-000000?style=for-the-badge&logo=ollama" alt="Ollama" />
     <img src="https://img.shields.io/badge/Win32-Desktop_Automation-178600?style=for-the-badge&logo=windows" alt="Win32" />
+    <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License" />
   </p>
 
   <p>
@@ -129,3 +130,9 @@ npm run dev
 > **Built for recruiters and engineering leaders:** This project demonstrates full-stack ownership, advanced AI agent orchestration, secure systems engineering, and an obsession with pixel-perfect UI/UX design.
 
 If you are looking for an engineer who builds robust, product-minded AI systems from the ground up, let's talk.
+
+---
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
